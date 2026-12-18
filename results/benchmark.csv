@@ -1,0 +1,43 @@
+dataset,minutes,model,mae,rmse,mape,n,mae_gap_low,mae_gap_high
+metr-la,15,Last value,3.4979,6.4158,8.6062,1246428,0.5646,0.6248
+metr-la,15,Same time last week,5.639,10.989,15.6078,1246428,2.3654,3.1731
+metr-la,15,Hour-of-week average,4.2488,7.928,13.3314,1246428,1.2288,1.4679
+metr-la,15,Hour-of-week median,3.9822,8.564,12.8301,1246428,0.9418,1.2289
+metr-la,15,Linear model,3.246,5.7604,8.9827,1246428,0.3282,0.3588
+metr-la,15,"Gradient boosting, squared loss",3.028,5.5329,8.3199,1246428,0.1175,0.1341
+metr-la,15,"Gradient boosting, absolute loss",2.9025,5.6688,7.9224,1246428,0.0,0.0
+metr-la,30,Last value,4.2053,8.0497,10.8529,1245810,0.7816,0.9174
+metr-la,30,Same time last week,5.6402,10.9912,15.6127,1245810,1.9152,2.7217
+metr-la,30,Hour-of-week average,4.25,7.9297,13.3364,1245810,0.8294,0.9665
+metr-la,30,Hour-of-week median,3.9832,8.5658,12.8347,1245810,0.5419,0.7299
+metr-la,30,Linear model,3.7292,6.7399,10.9307,1245810,0.3575,0.3927
+metr-la,30,"Gradient boosting, squared loss",3.489,6.4848,10.1551,1245810,0.1196,0.1504
+metr-la,30,"Gradient boosting, absolute loss",3.3535,6.76,9.8973,1245810,0.0,0.0
+metr-la,60,Last value,5.3812,10.3459,14.537,1244574,1.4706,1.8295
+metr-la,60,Same time last week,5.6429,10.9959,15.6235,1244574,1.5406,2.3739
+metr-la,60,Hour-of-week average,4.2524,7.9333,13.3467,1244574,0.4989,0.5646
+metr-la,60,Hour-of-week median,3.9854,8.5697,12.8446,1244574,0.211,0.3221
+metr-la,60,Linear model,4.0888,7.4405,12.3399,1244574,0.3468,0.386
+metr-la,60,"Gradient boosting, squared loss",3.854,7.2319,11.6319,1244574,0.1055,0.1555
+metr-la,60,"Gradient boosting, absolute loss",3.7218,7.593,11.5454,1244574,0.0,0.0
+pems-bay,15,Last value,1.5916,3.3869,3.231,3387258,0.1806,0.2316
+pems-bay,15,Same time last week,2.8123,6.473,6.3213,3387258,1.1729,1.7551
+pems-bay,15,Hour-of-week average,2.7381,5.4115,6.4884,3387258,1.1909,1.5405
+pems-bay,15,Hour-of-week median,2.6379,5.6966,6.2813,3387258,1.0996,1.4328
+pems-bay,15,Linear model,1.6116,3.1336,3.4326,3387258,0.2044,0.2606
+pems-bay,15,"Gradient boosting, squared loss",1.4209,2.8925,3.0998,3387258,0.0292,0.0481
+pems-bay,15,"Gradient boosting, absolute loss",1.3843,2.96,2.9701,3387258,0.0,0.0
+pems-bay,30,Last value,2.1719,4.9496,4.6408,3386283,0.3311,0.4837
+pems-bay,30,Same time last week,2.8119,6.4724,6.3203,3386283,0.8169,1.3723
+pems-bay,30,Hour-of-week average,2.7376,5.411,6.4875,3386283,0.8512,1.1416
+pems-bay,30,Hour-of-week median,2.6375,5.696,6.2805,3386283,0.756,1.0394
+pems-bay,30,Linear model,2.0869,4.1907,4.7315,3386283,0.2804,0.3876
+pems-bay,30,"Gradient boosting, squared loss",1.8094,3.8329,4.1935,3386283,0.0367,0.0676
+pems-bay,30,"Gradient boosting, absolute loss",1.761,3.9557,4.1283,3386283,0.0,0.0
+pems-bay,60,Last value,3.0407,6.9862,6.8241,3384333,0.7693,1.2044
+pems-bay,60,Same time last week,2.8121,6.4734,6.3215,3384333,0.5556,1.0535
+pems-bay,60,Hour-of-week average,2.7369,5.4104,6.4875,3384333,0.6059,0.8151
+pems-bay,60,Hour-of-week median,2.6373,5.6958,6.2809,3384333,0.5091,0.7118
+pems-bay,60,Linear model,2.3781,4.7738,5.5686,3384333,0.2849,0.3927
+pems-bay,60,"Gradient boosting, squared loss",2.0867,4.4045,4.9637,3384333,0.0317,0.0551
+pems-bay,60,"Gradient boosting, absolute loss",2.0445,4.57,4.9752,3384333,0.0,0.0

@@ -1,0 +1,78 @@
+test,minutes,model,setup,mae
+horizon,60,Last value,mean over the 12 steps up to 60 minutes,4.242
+horizon,60,Last value,at 60 minutes,5.381
+interpolation,15,Last value,"filled with the last reading, all forecasts",3.498
+interpolation,15,Last value,"filled with the last reading, forecasts made inside a gap",7.254
+interpolation,15,Last value,"filled by interpolation, all forecasts",3.457
+interpolation,15,Last value,"filled by interpolation, forecasts made inside a gap",3.294
+interpolation,15,"share of scored forecasts made inside a gap, percent",,1.039
+average,60,Hour-of-week average,average from the training period,4.223
+split,60,Gradient boosting,"past rows, average from the training period",3.69
+split,60,Gradient boosting with a date feature,"past rows, average from the training period",3.727
+split,60,Gradient boosting,"random rows, average from the training period",3.635
+split,60,Gradient boosting with a date feature,"random rows, average from the training period",3.576
+average,60,Hour-of-week average,average from the whole period,4.025
+average,60,Gradient boosting,"past rows, average from the whole period",3.561
+zeros,15,Last value,zeros kept and scored as speeds,4.055
+zeros,15,Last value,"zeros kept in the features, scored on real readings",4.016
+zeros,15,Last value,zeros treated as missing,3.498
+zeros,15,Same time last week,zeros kept and scored as speeds,17.787
+zeros,15,Same time last week,"zeros kept in the features, scored on real readings",12.993
+zeros,15,Same time last week,zeros treated as missing,5.639
+zeros,15,Hour-of-week average,zeros kept and scored as speeds,12.992
+zeros,15,Hour-of-week average,"zeros kept in the features, scored on real readings",7.146
+zeros,15,Hour-of-week average,zeros treated as missing,4.249
+zeros,15,Hour-of-week median,zeros kept and scored as speeds,10.838
+zeros,15,Hour-of-week median,"zeros kept in the features, scored on real readings",4.036
+zeros,15,Hour-of-week median,zeros treated as missing,3.982
+zeros,15,Linear model,zeros kept and scored as speeds,4.773
+zeros,15,Linear model,"zeros kept in the features, scored on real readings",3.915
+zeros,15,Linear model,zeros treated as missing,3.246
+zeros,15,"Gradient boosting, squared loss",zeros kept and scored as speeds,5.026
+zeros,15,"Gradient boosting, squared loss","zeros kept in the features, scored on real readings",3.689
+zeros,15,"Gradient boosting, squared loss",zeros treated as missing,3.028
+zeros,15,"Gradient boosting, absolute loss",zeros kept and scored as speeds,4.926
+zeros,15,"Gradient boosting, absolute loss","zeros kept in the features, scored on real readings",3.384
+zeros,15,"Gradient boosting, absolute loss",zeros treated as missing,2.902
+zeros,30,Last value,zeros kept and scored as speeds,5.377
+zeros,30,Last value,"zeros kept in the features, scored on real readings",5.094
+zeros,30,Last value,zeros treated as missing,4.205
+zeros,30,Same time last week,zeros kept and scored as speeds,17.793
+zeros,30,Same time last week,"zeros kept in the features, scored on real readings",12.997
+zeros,30,Same time last week,zeros treated as missing,5.64
+zeros,30,Hour-of-week average,zeros kept and scored as speeds,12.997
+zeros,30,Hour-of-week average,"zeros kept in the features, scored on real readings",7.148
+zeros,30,Hour-of-week average,zeros treated as missing,4.25
+zeros,30,Hour-of-week median,zeros kept and scored as speeds,10.842
+zeros,30,Hour-of-week median,"zeros kept in the features, scored on real readings",4.037
+zeros,30,Hour-of-week median,zeros treated as missing,3.983
+zeros,30,Linear model,zeros kept and scored as speeds,6.376
+zeros,30,Linear model,"zeros kept in the features, scored on real readings",4.949
+zeros,30,Linear model,zeros treated as missing,3.729
+zeros,30,"Gradient boosting, squared loss",zeros kept and scored as speeds,6.327
+zeros,30,"Gradient boosting, squared loss","zeros kept in the features, scored on real readings",4.548
+zeros,30,"Gradient boosting, squared loss",zeros treated as missing,3.489
+zeros,30,"Gradient boosting, absolute loss",zeros kept and scored as speeds,5.975
+zeros,30,"Gradient boosting, absolute loss","zeros kept in the features, scored on real readings",4.132
+zeros,30,"Gradient boosting, absolute loss",zeros treated as missing,3.354
+zeros,60,Last value,zeros kept and scored as speeds,7.427
+zeros,60,Last value,"zeros kept in the features, scored on real readings",6.799
+zeros,60,Last value,zeros treated as missing,5.381
+zeros,60,Same time last week,zeros kept and scored as speeds,17.805
+zeros,60,Same time last week,"zeros kept in the features, scored on real readings",13.006
+zeros,60,Same time last week,zeros treated as missing,5.643
+zeros,60,Hour-of-week average,zeros kept and scored as speeds,13.006
+zeros,60,Hour-of-week average,"zeros kept in the features, scored on real readings",7.153
+zeros,60,Hour-of-week average,zeros treated as missing,4.252
+zeros,60,Hour-of-week median,zeros kept and scored as speeds,10.849
+zeros,60,Hour-of-week median,"zeros kept in the features, scored on real readings",4.039
+zeros,60,Hour-of-week median,zeros treated as missing,3.985
+zeros,60,Linear model,zeros kept and scored as speeds,8.344
+zeros,60,Linear model,"zeros kept in the features, scored on real readings",6.229
+zeros,60,Linear model,zeros treated as missing,4.089
+zeros,60,"Gradient boosting, squared loss",zeros kept and scored as speeds,7.71
+zeros,60,"Gradient boosting, squared loss","zeros kept in the features, scored on real readings",5.429
+zeros,60,"Gradient boosting, squared loss",zeros treated as missing,3.854
+zeros,60,"Gradient boosting, absolute loss",zeros kept and scored as speeds,7.276
+zeros,60,"Gradient boosting, absolute loss","zeros kept in the features, scored on real readings",4.766
+zeros,60,"Gradient boosting, absolute loss",zeros treated as missing,3.722

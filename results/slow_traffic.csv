@@ -1,0 +1,85 @@
+dataset,minutes,model,actual_speed,share_pct,mae,rmse,mape,n
+metr-la,15,Last value,under 40 mph,12.3328,7.3368,11.5035,33.68,153720
+metr-la,15,Last value,40 mph and over,87.6672,2.9578,5.3232,5.0788,1092708
+metr-la,15,Same time last week,under 40 mph,12.3328,14.4049,20.8976,73.343,153720
+metr-la,15,Same time last week,40 mph and over,87.6672,4.4058,8.7356,7.4858,1092708
+metr-la,15,Hour-of-week average,under 40 mph,12.3328,13.3142,17.9627,72.2972,153720
+metr-la,15,Hour-of-week average,40 mph and over,87.6672,2.9736,5.1288,5.0362,1092708
+metr-la,15,Hour-of-week median,under 40 mph,12.3328,13.6569,19.9873,71.5987,153720
+metr-la,15,Hour-of-week median,40 mph and over,87.6672,2.6211,5.2402,4.5626,1092708
+metr-la,15,Linear model,under 40 mph,12.3328,8.0607,11.6092,41.7555,153720
+metr-la,15,Linear model,40 mph and over,87.6672,2.5687,4.3464,4.3722,1092708
+metr-la,15,"Gradient boosting, squared loss",under 40 mph,12.3328,7.7184,11.4872,38.6209,153720
+metr-la,15,"Gradient boosting, squared loss",40 mph and over,87.6672,2.3682,4.0444,4.0572,1092708
+metr-la,15,"Gradient boosting, absolute loss",under 40 mph,12.3328,7.5698,11.8274,36.4212,153720
+metr-la,15,"Gradient boosting, absolute loss",40 mph and over,87.6672,2.2459,4.1203,3.9133,1092708
+metr-la,30,Last value,under 40 mph,12.3385,9.6737,14.8432,46.1552,153714
+metr-la,30,Last value,40 mph and over,87.6615,3.4357,6.5504,5.8841,1092096
+metr-la,30,Same time last week,under 40 mph,12.3385,14.4054,20.898,73.3457,153714
+metr-la,30,Same time last week,40 mph and over,87.6615,4.4064,8.7373,7.4867,1092096
+metr-la,30,Hour-of-week average,under 40 mph,12.3385,13.3147,17.9631,72.2999,153714
+metr-la,30,Hour-of-week average,40 mph and over,87.6615,2.9741,5.1298,5.0372,1092096
+metr-la,30,Hour-of-week median,under 40 mph,12.3385,13.6574,19.9877,71.6014,153714
+metr-la,30,Hour-of-week median,40 mph and over,87.6615,2.6215,5.2411,4.5633,1092096
+metr-la,30,Linear model,under 40 mph,12.3385,10.2969,14.306,54.8348,153714
+metr-la,30,Linear model,40 mph and over,87.6615,2.8047,4.7972,4.7512,1092096
+metr-la,30,"Gradient boosting, squared loss",under 40 mph,12.3385,9.746,14.073,50.6978,153714
+metr-la,30,"Gradient boosting, squared loss",40 mph and over,87.6615,2.6083,4.4828,4.4486,1092096
+metr-la,30,"Gradient boosting, absolute loss",under 40 mph,12.3385,9.9922,15.0619,50.2841,153714
+metr-la,30,"Gradient boosting, absolute loss",40 mph and over,87.6615,2.4191,4.4943,4.2128,1092096
+metr-la,60,Last value,under 40 mph,12.3499,13.422,19.317,66.4083,153704
+metr-la,60,Last value,40 mph and over,87.6501,4.2483,8.3392,7.2283,1090870
+metr-la,60,Same time last week,under 40 mph,12.3499,14.4062,20.8986,73.35,153704
+metr-la,60,Same time last week,40 mph and over,87.6501,4.4082,8.7411,7.4898,1090870
+metr-la,60,Hour-of-week average,under 40 mph,12.3499,13.3155,17.9636,72.3044,153704
+metr-la,60,Hour-of-week average,40 mph and over,87.6501,2.9754,5.132,5.0395,1090870
+metr-la,60,Hour-of-week median,under 40 mph,12.3499,13.6582,19.9884,71.6058,153704
+metr-la,60,Hour-of-week median,40 mph and over,87.6501,2.6225,5.2434,4.5651,1090870
+metr-la,60,Linear model,under 40 mph,12.3499,11.8839,16.2578,64.0787,153704
+metr-la,60,Linear model,40 mph and over,87.6501,2.9905,5.0911,5.0498,1090870
+metr-la,60,"Gradient boosting, squared loss",under 40 mph,12.3499,11.3087,15.9954,60.3446,153704
+metr-la,60,"Gradient boosting, squared loss",40 mph and over,87.6501,2.8037,4.86,4.7682,1090870
+metr-la,60,"Gradient boosting, absolute loss",under 40 mph,12.3499,11.89,17.3873,61.7706,153704
+metr-la,60,"Gradient boosting, absolute loss",40 mph and over,87.6501,2.5709,4.8146,4.4686,1090870
+pems-bay,15,Last value,under 40 mph,5.1091,5.1442,8.3846,19.7336,173057
+pems-bay,15,Last value,40 mph and over,94.8909,1.4003,2.8816,2.3424,3214201
+pems-bay,15,Same time last week,under 40 mph,5.1091,11.2111,17.2288,50.9872,173057
+pems-bay,15,Same time last week,40 mph and over,94.8909,2.3601,5.3079,3.9164,3214201
+pems-bay,15,Hour-of-week average,under 40 mph,5.1091,12.3927,16.6364,59.0218,173057
+pems-bay,15,Hour-of-week average,40 mph and over,94.8909,2.2182,3.9949,3.66,3214201
+pems-bay,15,Hour-of-week median,under 40 mph,5.1091,12.3199,17.8918,57.1147,173057
+pems-bay,15,Hour-of-week median,40 mph and over,94.8909,2.1166,4.1187,3.5444,3214201
+pems-bay,15,Linear model,under 40 mph,5.1091,5.662,8.3245,24.2668,173057
+pems-bay,15,Linear model,40 mph and over,94.8909,1.3935,2.5723,2.3108,3214201
+pems-bay,15,"Gradient boosting, squared loss",under 40 mph,5.1091,5.3941,8.1798,23.2583,173057
+pems-bay,15,"Gradient boosting, squared loss",40 mph and over,94.8909,1.2069,2.2836,2.0144,3214201
+pems-bay,15,"Gradient boosting, absolute loss",under 40 mph,5.1091,5.1668,8.2527,21.2401,173057
+pems-bay,15,"Gradient boosting, absolute loss",40 mph and over,94.8909,1.1806,2.3593,1.9864,3214201
+pems-bay,30,Last value,under 40 mph,5.1083,8.3312,12.8795,33.586,172983
+pems-bay,30,Last value,40 mph and over,94.8917,1.8403,4.1094,3.0826,3213300
+pems-bay,30,Same time last week,under 40 mph,5.1083,11.2078,17.2251,50.9803,172983
+pems-bay,30,Same time last week,40 mph and over,94.8917,2.3599,5.308,3.916,3213300
+pems-bay,30,Hour-of-week average,under 40 mph,5.1083,12.3912,16.6357,59.0226,172983
+pems-bay,30,Hour-of-week average,40 mph and over,94.8917,2.2179,3.9946,3.6593,3213300
+pems-bay,30,Hour-of-week median,under 40 mph,5.1083,12.3174,17.8899,57.1118,172983
+pems-bay,30,Hour-of-week median,40 mph and over,94.8917,2.1164,4.1185,3.544,3213300
+pems-bay,30,Linear model,under 40 mph,5.1083,8.7406,12.1719,39.4339,172983
+pems-bay,30,Linear model,40 mph and over,94.8917,1.7287,3.2452,2.8634,3213300
+pems-bay,30,"Gradient boosting, squared loss",under 40 mph,5.1083,8.0791,11.7347,36.5175,172983
+pems-bay,30,"Gradient boosting, squared loss",40 mph and over,94.8917,1.4719,2.8406,2.4534,3213300
+pems-bay,30,"Gradient boosting, absolute loss",under 40 mph,5.1083,8.2444,12.4359,36.648,172983
+pems-bay,30,"Gradient boosting, absolute loss",40 mph and over,94.8917,1.4119,2.8573,2.3776,3213300
+pems-bay,60,Last value,under 40 mph,5.1103,13.3808,18.6346,56.6119,172949
+pems-bay,60,Last value,40 mph and over,94.8897,2.4839,5.7213,4.1427,3211384
+pems-bay,60,Same time last week,under 40 mph,5.1103,11.2087,17.2259,50.9858,172949
+pems-bay,60,Same time last week,40 mph and over,94.8897,2.3599,5.3086,3.9161,3211384
+pems-bay,60,Hour-of-week average,under 40 mph,5.1103,12.391,16.6355,59.0244,172949
+pems-bay,60,Hour-of-week average,40 mph and over,94.8897,2.217,3.9932,3.6581,3211384
+pems-bay,60,Hour-of-week median,under 40 mph,5.1103,12.3167,17.8893,57.1122,172949
+pems-bay,60,Hour-of-week median,40 mph and over,94.8897,2.116,4.1175,3.5434,3211384
+pems-bay,60,Linear model,under 40 mph,5.1103,10.6852,14.3868,49.8058,172949
+pems-bay,60,Linear model,40 mph and over,94.8897,1.9307,3.5874,3.1862,3211384
+pems-bay,60,"Gradient boosting, squared loss",under 40 mph,5.1103,9.7193,13.6853,45.4311,172949
+pems-bay,60,"Gradient boosting, squared loss",40 mph and over,94.8897,1.6756,3.2184,2.7844,3211384
+pems-bay,60,"Gradient boosting, absolute loss",under 40 mph,5.1103,10.2156,14.7571,47.3088,172949
+pems-bay,60,"Gradient boosting, absolute loss",40 mph and over,94.8897,1.6045,3.2065,2.6953,3211384

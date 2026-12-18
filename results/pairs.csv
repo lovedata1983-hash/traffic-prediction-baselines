@@ -1,0 +1,43 @@
+dataset,minutes,first,second,mae_gap,low,high
+metr-la,15,Hour-of-week average,Last value,0.751,0.6301,0.8863
+metr-la,15,Hour-of-week average,Same time last week,-1.3902,-1.8472,-1.0037
+metr-la,15,Linear model,Last value,-0.2518,-0.2822,-0.2184
+metr-la,15,Hour-of-week median,Hour-of-week average,-0.2667,-0.2982,-0.2276
+metr-la,15,Hour-of-week median,Linear model,0.7361,0.6109,0.8743
+metr-la,15,Hour-of-week median,Last value,0.4843,0.344,0.6453
+metr-la,15,Hour-of-week median,Same time last week,-1.6568,-2.1223,-1.2686
+metr-la,30,Hour-of-week average,Last value,0.0446,-0.059,0.1577
+metr-la,30,Hour-of-week average,Same time last week,-1.3902,-1.8469,-1.0028
+metr-la,30,Linear model,Last value,-0.4762,-0.5352,-0.4111
+metr-la,30,Hour-of-week median,Hour-of-week average,-0.2668,-0.2982,-0.2278
+metr-la,30,Hour-of-week median,Linear model,0.254,0.1738,0.3467
+metr-la,30,Hour-of-week median,Last value,-0.2222,-0.3421,-0.087
+metr-la,30,Hour-of-week median,Same time last week,-1.657,-2.1249,-1.2676
+metr-la,60,Hour-of-week average,Last value,-1.1288,-1.3036,-0.936
+metr-la,60,Hour-of-week average,Same time last week,-1.3905,-1.8522,-1.0015
+metr-la,60,Linear model,Last value,-1.2924,-1.4522,-1.1144
+metr-la,60,Hour-of-week median,Hour-of-week average,-0.2671,-0.2987,-0.2283
+metr-la,60,Hour-of-week median,Linear model,-0.1035,-0.1563,-0.0418
+metr-la,60,Hour-of-week median,Last value,-1.3959,-1.5768,-1.1942
+metr-la,60,Hour-of-week median,Same time last week,-1.6575,-2.1308,-1.2662
+pems-bay,15,Hour-of-week average,Last value,1.1465,0.9929,1.3343
+pems-bay,15,Hour-of-week average,Same time last week,-0.0742,-0.2892,0.0828
+pems-bay,15,Linear model,Last value,0.02,-0.013,0.0695
+pems-bay,15,Hour-of-week median,Hour-of-week average,-0.1001,-0.1251,-0.0764
+pems-bay,15,Hour-of-week median,Linear model,1.0263,0.8933,1.1752
+pems-bay,15,Hour-of-week median,Last value,1.0463,0.8987,1.2293
+pems-bay,15,Hour-of-week median,Same time last week,-0.1743,-0.3909,-0.0141
+pems-bay,30,Hour-of-week average,Last value,0.5657,0.4353,0.7718
+pems-bay,30,Hour-of-week average,Same time last week,-0.0743,-0.2891,0.0822
+pems-bay,30,Linear model,Last value,-0.085,-0.1658,0.0249
+pems-bay,30,Hour-of-week median,Hour-of-week average,-0.1,-0.1251,-0.0763
+pems-bay,30,Hour-of-week median,Linear model,0.5506,0.4707,0.6558
+pems-bay,30,Hour-of-week median,Last value,0.4657,0.329,0.6692
+pems-bay,30,Hour-of-week median,Same time last week,-0.1743,-0.3909,-0.014
+pems-bay,60,Hour-of-week average,Last value,-0.3038,-0.5367,-0.0127
+pems-bay,60,Hour-of-week average,Same time last week,-0.0752,-0.2894,0.0813
+pems-bay,60,Linear model,Last value,-0.6626,-0.8644,-0.429
+pems-bay,60,Hour-of-week median,Hour-of-week average,-0.0996,-0.1249,-0.0761
+pems-bay,60,Hour-of-week median,Linear model,0.2592,0.1993,0.3352
+pems-bay,60,Hour-of-week median,Last value,-0.4034,-0.6447,-0.1081
+pems-bay,60,Hour-of-week median,Same time last week,-0.1748,-0.392,-0.0141
