@@ -190,3 +190,5 @@ The code is under the Apache License 2.0. The license of the speed data is less 
 - [scikit-learn: cross-validation of time series data](https://scikit-learn.org/stable/modules/cross_validation.html)
 - [TomTom Traffic Stats documentation](https://docs.tomtom.com/traffic-stats/documentation/product-information/introduction?utm_source=github&utm_medium=referral&utm_content=traffic-prediction-baselines)
 - [awesome-traffic-data: where to get traffic, crash and flow data](https://github.com/lovedata1983-hash/awesome-traffic-data)
+- [databricks-traffic-starter: free traffic samples as Delta tables, with a bundle and jobs](https://github.com/lovedata1983-hash/databricks-traffic-starter)
+- [dbt-road-traffic: road traffic data as tested dbt models](https://github.com/lovedata1983-hash/dbt-road-traffic)
